@@ -1,0 +1,355 @@
+{
+  "defaultMix": 0.0,
+  "mixes": [],
+  "mixInfos": [],
+  "animations": [
+    {
+      "name": "axe",
+      "offset": 14005,
+      "length": 11365,
+      "duration": null
+    },
+    {
+      "name": "battle_idle",
+      "offset": 25370,
+      "length": 4953,
+      "duration": 1.0
+    },
+    {
+      "name": "battle_idle_back",
+      "offset": 30323,
+      "length": 5187,
+      "duration": 1.0
+    },
+    {
+      "name": "blink",
+      "offset": 35510,
+      "length": 191,
+      "duration": 1.0
+    },
+    {
+      "name": "call_user",
+      "offset": 35701,
+      "length": 10409,
+      "duration": null
+    },
+    {
+      "name": "die",
+      "offset": 46110,
+      "length": 1407,
+      "duration": 0.46666666865348816
+    },
+    {
+      "name": "drop",
+      "offset": 47517,
+      "length": 12881,
+      "duration": null
+    },
+    {
+      "name": "eat",
+      "offset": 60398,
+      "length": 12222,
+      "duration": null
+    },
+    {
+      "name": "greeting",
+      "offset": 72620,
+      "length": 6255,
+      "duration": null
+    },
+    {
+      "name": "greeting_back",
+      "offset": 78875,
+      "length": 5731,
+      "duration": null
+    },
+    {
+      "name": "hammer",
+      "offset": 84606,
+      "length": 5113,
+      "duration": null
+    },
+    {
+      "name": "hang",
+      "offset": 89719,
+      "length": 6272,
+      "duration": null
+    },
+    {
+      "name": "idle",
+      "offset": 95991,
+      "length": 4711,
+      "duration": 2.0
+    },
+    {
+      "name": "idle_back",
+      "offset": 100702,
+      "length": 3855,
+      "duration": 2.0
+    },
+    {
+      "name": "inactive",
+      "offset": 104557,
+      "length": 2754,
+      "duration": 0.1666666716337204
+    },
+    {
+      "name": "inactive_back",
+      "offset": 107311,
+      "length": 1787,
+      "duration": 0.1666666716337204
+    },
+    {
+      "name": "joy",
+      "offset": 109098,
+      "length": 8504,
+      "duration": 2.799999952316284
+    },
+    {
+      "name": "jump2_back",
+      "offset": 117602,
+      "length": 17010,
+      "duration": 0.3333333432674408
+    },
+    {
+      "name": "jump_back",
+      "offset": 134612,
+      "length": 2127,
+      "duration": 0.20000000298023224
+    },
+    {
+      "name": "lose",
+      "offset": 136739,
+      "length": 5446,
+      "duration": 1.2666666507720947
+    },
+    {
+      "name": "personal1",
+      "offset": 142185,
+      "length": 15130,
+      "duration": null
+    },
+    {
+      "name": "personal2",
+      "offset": 157315,
+      "length": 13937,
+      "duration": null
+    },
+    {
+      "name": "pickax",
+      "offset": 171252,
+      "length": 8908,
+      "duration": null
+    },
+    {
+      "name": "pickup",
+      "offset": 180160,
+      "length": 8273,
+      "duration": null
+    },
+    {
+      "name": "pot",
+      "offset": 188433,
+      "length": 6929,
+      "duration": null
+    },
+    {
+      "name": "run",
+      "offset": 195362,
+      "length": 5682,
+      "duration": 0.2666666805744171
+    },
+    {
+      "name": "run_back",
+      "offset": 201044,
+      "length": 4881,
+      "duration": 0.2666666805744171
+    },
+    {
+      "name": "see_user",
+      "offset": 205925,
+      "length": 3973,
+      "duration": 2.0
+    },
+    {
+      "name": "see_user_in",
+      "offset": 209898,
+      "length": 5148,
+      "duration": 0.5666666626930237
+    },
+    {
+      "name": "shadow_mix",
+      "offset": 215046,
+      "length": 28,
+      "duration": 0.0
+    },
+    {
+      "name": "sit",
+      "offset": 215074,
+      "length": 4372,
+      "duration": 1.6666666269302368
+    },
+    {
+      "name": "sit_back",
+      "offset": 219446,
+      "length": 3807,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_back_over",
+      "offset": 223253,
+      "length": 3812,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_floor",
+      "offset": 227065,
+      "length": 3430,
+      "duration": 1.6666666269302368
+    },
+    {
+      "name": "sit_floor_back",
+      "offset": 230495,
+      "length": 4358,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_talk",
+      "offset": 234853,
+      "length": 5017,
+      "duration": 1.6666666269302368
+    },
+    {
+      "name": "sit_talk_back",
+      "offset": 239870,
+      "length": 4689,
+      "duration": 2.0
+    },
+    {
+      "name": "skill1",
+      "offset": 244559,
+      "length": 10753,
+      "duration": 1.1666666269302368
+    },
+    {
+      "name": "skill1_back",
+      "offset": 255312,
+      "length": 8476,
+      "duration": 1.1666666269302368
+    },
+    {
+      "name": "skill2",
+      "offset": 263788,
+      "length": 5785,
+      "duration": 0.4000000059604645
+    },
+    {
+      "name": "skill2_back",
+      "offset": 269573,
+      "length": 4768,
+      "duration": 0.4000000059604645
+    },
+    {
+      "name": "skill2_end",
+      "offset": 274341,
+      "length": 3423,
+      "duration": 0.1666666716337204
+    },
+    {
+      "name": "skill2_end_back",
+      "offset": 277764,
+      "length": 3675,
+      "duration": 0.1666666716337204
+    },
+    {
+      "name": "skill2_loop",
+      "offset": 281439,
+      "length": 6432,
+      "duration": 0.4000000059604645
+    },
+    {
+      "name": "skill2_loop_back",
+      "offset": 287871,
+      "length": 4283,
+      "duration": 0.4000000059604645
+    },
+    {
+      "name": "skill3",
+      "offset": 292154,
+      "length": 11531,
+      "duration": 1.6666666269302368
+    },
+    {
+      "name": "skill3_back",
+      "offset": 303685,
+      "length": 8455,
+      "duration": 1.6666666269302368
+    },
+    {
+      "name": "slide_back",
+      "offset": 312140,
+      "length": 2554,
+      "duration": 0.2666666805744171
+    },
+    {
+      "name": "smile",
+      "offset": 314694,
+      "length": 7253,
+      "duration": null
+    },
+    {
+      "name": "sprinkle",
+      "offset": 321947,
+      "length": 4627,
+      "duration": null
+    },
+    {
+      "name": "standard",
+      "offset": 326574,
+      "length": 3785,
+      "duration": 2.6666667461395264
+    },
+    {
+      "name": "surprise",
+      "offset": 330359,
+      "length": 8248,
+      "duration": null
+    },
+    {
+      "name": "talk",
+      "offset": 338607,
+      "length": 4214,
+      "duration": 2.0
+    },
+    {
+      "name": "talk_back",
+      "offset": 342821,
+      "length": 4304,
+      "duration": 2.0
+    },
+    {
+      "name": "touch",
+      "offset": 347125,
+      "length": 16079,
+      "duration": 3.4666666984558105
+    },
+    {
+      "name": "walk",
+      "offset": 363204,
+      "length": 5511,
+      "duration": 1.0
+    },
+    {
+      "name": "walk_back",
+      "offset": 368715,
+      "length": 4453,
+      "duration": 1.0
+    },
+    {
+      "name": "wash",
+      "offset": 373168,
+      "length": 7454,
+      "duration": null
+    }
+  ]
+}

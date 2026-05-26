@@ -1,0 +1,454 @@
+
+cookie0121.png
+size: 1536,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+121_face_BOTTOM_bad
+  rotate: false
+  xy: 1014, 101
+  size: 33, 25
+  orig: 33, 25
+  offset: 0, 0
+  index: -1
+121_face_BOTTOM_defalt
+  rotate: true
+  xy: 80, 2
+  size: 39, 11
+  orig: 39, 11
+  offset: 0, 0
+  index: -1
+121_face_BOTTOM_eat
+  rotate: true
+  xy: 847, 102
+  size: 23, 16
+  orig: 23, 16
+  offset: 0, 0
+  index: -1
+121_face_BOTTOM_fighting
+  rotate: true
+  xy: 1489, 213
+  size: 28, 25
+  orig: 28, 25
+  offset: 0, 0
+  index: -1
+121_face_BOTTOM_happy
+  rotate: false
+  xy: 1427, 239
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+121_face_BOTTOM_lie
+  rotate: false
+  xy: 865, 104
+  size: 13, 21
+  orig: 13, 21
+  offset: 0, 0
+  index: -1
+121_face_BOTTOM_pick
+  rotate: true
+  xy: 1413, 137
+  size: 34, 12
+  orig: 34, 12
+  offset: 0, 0
+  index: -1
+121_face_BOTTOM_sad
+  rotate: true
+  xy: 1385, 129
+  size: 36, 26
+  orig: 36, 26
+  offset: 0, 0
+  index: -1
+121_face_TOP_defalt
+  rotate: true
+  xy: 404, 3
+  size: 81, 34
+  orig: 81, 34
+  offset: 0, 0
+  index: -1
+121_face_TOP_defalt_2
+  rotate: true
+  xy: 440, 3
+  size: 81, 34
+  orig: 81, 34
+  offset: 0, 0
+  index: -1
+121_face_TOP_hang
+  rotate: false
+  xy: 1138, 111
+  size: 73, 45
+  orig: 73, 45
+  offset: 0, 0
+  index: -1
+121_face_TOP_happy
+  rotate: false
+  xy: 129, 5
+  size: 73, 36
+  orig: 73, 36
+  offset: 0, 0
+  index: -1
+121_face_TOP_pickbad
+  rotate: true
+  xy: 1324, 42
+  size: 73, 36
+  orig: 73, 36
+  offset: 0, 0
+  index: -1
+121_face_TOP_sad
+  rotate: true
+  xy: 561, 8
+  size: 76, 33
+  orig: 76, 33
+  offset: 0, 0
+  index: -1
+121_face_TOP_touch
+  rotate: false
+  xy: 1281, 117
+  size: 69, 42
+  orig: 69, 42
+  offset: 0, 0
+  index: -1
+121_hair_1
+  rotate: true
+  xy: 801, 127
+  size: 143, 92
+  orig: 143, 92
+  offset: 0, 0
+  index: -1
+121_hair_2
+  rotate: false
+  xy: 387, 86
+  size: 183, 184
+  orig: 183, 184
+  offset: 0, 0
+  index: -1
+121_head
+  rotate: true
+  xy: 1149, 161
+  size: 109, 104
+  orig: 109, 104
+  offset: 0, 0
+  index: -1
+121_head_2
+  rotate: true
+  xy: 1255, 161
+  size: 109, 104
+  orig: 109, 104
+  offset: 0, 0
+  index: -1
+121_paper
+  rotate: false
+  xy: 1116, 10
+  size: 101, 92
+  orig: 101, 92
+  offset: 0, 0
+  index: -1
+121_scar
+  rotate: false
+  xy: 1487, 51
+  size: 27, 32
+  orig: 27, 32
+  offset: 0, 0
+  index: -1
+121_scarf_1
+  rotate: false
+  xy: 1338, 4
+  size: 57, 36
+  orig: 57, 36
+  offset: 0, 0
+  index: -1
+121_scarf_2
+  rotate: false
+  xy: 1427, 139
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+121_weapon
+  rotate: false
+  xy: 1280, 39
+  size: 42, 74
+  orig: 42, 74
+  offset: 0, 0
+  index: -1
+Layer 17
+  rotate: false
+  xy: 1487, 85
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+TownCookieShadow
+  rotate: true
+  xy: 1039, 153
+  size: 117, 75
+  orig: 117, 75
+  offset: 0, 0
+  index: -1
+axe
+  rotate: false
+  xy: 895, 128
+  size: 142, 142
+  orig: 142, 142
+  offset: 0, 0
+  index: -1
+ball
+  rotate: false
+  xy: 476, 6
+  size: 83, 78
+  orig: 83, 78
+  offset: 0, 0
+  index: -1
+band_1
+  rotate: true
+  xy: 1085, 103
+  size: 48, 14
+  orig: 48, 14
+  offset: 0, 0
+  index: -1
+band_2
+  rotate: true
+  xy: 387, 55
+  size: 29, 14
+  orig: 29, 14
+  offset: 0, 0
+  index: -1
+band_3
+  rotate: false
+  xy: 1413, 118
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 1362, 44
+  size: 63, 71
+  orig: 63, 71
+  offset: 0, 0
+  index: -1
+broom
+  rotate: true
+  xy: 829, 3
+  size: 96, 285
+  orig: 96, 285
+  offset: 0, 0
+  index: -1
+coin_1
+  rotate: true
+  xy: 1352, 117
+  size: 42, 31
+  orig: 42, 31
+  offset: 0, 0
+  index: -1
+coin_2
+  rotate: false
+  xy: 1361, 167
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1
+cookie01210009
+  rotate: false
+  xy: 801, 101
+  size: 44, 24
+  orig: 44, 24
+  offset: 0, 0
+  index: -1
+face_bad
+  rotate: true
+  xy: 1427, 51
+  size: 65, 58
+  orig: 65, 58
+  offset: 0, 0
+  index: -1
+face_default_MID_3
+  rotate: false
+  xy: 1460, 243
+  size: 71, 27
+  orig: 71, 27
+  offset: 0, 0
+  index: -1
+face_eat_MID_2
+  rotate: false
+  xy: 1427, 210
+  size: 60, 27
+  orig: 60, 27
+  offset: 0, 0
+  index: -1
+face_fighting
+  rotate: false
+  xy: 1361, 210
+  size: 64, 60
+  orig: 64, 60
+  offset: 0, 0
+  index: -1
+face_hang_MID
+  rotate: false
+  xy: 297, 5
+  size: 69, 48
+  orig: 69, 48
+  offset: 0, 0
+  index: -1
+face_happy_MID_4
+  rotate: false
+  xy: 946, 101
+  size: 66, 25
+  orig: 66, 25
+  offset: 0, 0
+  index: -1
+face_lie_MID_3
+  rotate: false
+  xy: 1461, 119
+  size: 58, 27
+  orig: 58, 27
+  offset: 0, 0
+  index: -1
+face_pick
+  rotate: false
+  xy: 1213, 115
+  size: 66, 44
+  orig: 66, 44
+  offset: 0, 0
+  index: -1
+face_sad_MID
+  rotate: false
+  xy: 880, 107
+  size: 64, 18
+  orig: 64, 18
+  offset: 0, 0
+  index: -1
+face_special0_MID_5
+  rotate: false
+  xy: 1397, 2
+  size: 61, 40
+  orig: 61, 40
+  offset: 0, 0
+  index: -1
+face_touch
+  rotate: false
+  xy: 1462, 148
+  size: 66, 60
+  orig: 66, 60
+  offset: 0, 0
+  index: -1
+hammer
+  rotate: false
+  xy: 2, 43
+  size: 170, 227
+  orig: 170, 227
+  offset: 0, 0
+  index: -1
+head_black
+  rotate: false
+  xy: 724, 2
+  size: 103, 97
+  orig: 103, 97
+  offset: 0, 0
+  index: -1
+interaction_effect_01
+  rotate: false
+  xy: 2, 2
+  size: 76, 39
+  orig: 76, 39
+  offset: 0, 0
+  index: -1
+interaction_effect_02
+  rotate: true
+  xy: 1219, 10
+  size: 103, 59
+  orig: 103, 59
+  offset: 0, 0
+  index: -1
+interaction_poster
+  rotate: true
+  xy: 596, 3
+  size: 88, 126
+  orig: 88, 126
+  offset: 0, 0
+  index: -1
+n2_arm_1
+  rotate: true
+  xy: 1101, 104
+  size: 47, 35
+  orig: 47, 35
+  offset: 0, 0
+  index: -1
+n2_arm_2_1
+  rotate: false
+  xy: 1280, 2
+  size: 56, 35
+  orig: 56, 35
+  offset: 0, 0
+  index: -1
+n2_arm_2_2
+  rotate: false
+  xy: 1404, 173
+  size: 56, 35
+  orig: 56, 35
+  offset: 0, 0
+  index: -1
+n2_arm_2_3
+  rotate: false
+  xy: 1460, 14
+  size: 56, 35
+  orig: 56, 35
+  offset: 0, 0
+  index: -1
+n2_leg_1
+  rotate: false
+  xy: 93, 3
+  size: 34, 38
+  orig: 34, 38
+  offset: 0, 0
+  index: -1
+n2_leg_2_1
+  rotate: false
+  xy: 368, 5
+  size: 34, 48
+  orig: 34, 48
+  offset: 0, 0
+  index: -1
+n2_leg_2_2
+  rotate: false
+  xy: 1049, 103
+  size: 34, 48
+  orig: 34, 48
+  offset: 0, 0
+  index: -1
+pickax
+  rotate: false
+  xy: 174, 55
+  size: 211, 215
+  orig: 211, 215
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: true
+  xy: 204, 3
+  size: 50, 91
+  orig: 50, 91
+  offset: 0, 0
+  index: -1
+straw
+  rotate: false
+  xy: 701, 101
+  size: 98, 169
+  orig: 98, 169
+  offset: 0, 0
+  index: -1
+wateringcan
+  rotate: true
+  xy: 572, 93
+  size: 177, 127
+  orig: 177, 127
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: false
+  xy: 1116, 158
+  size: 31, 112
+  orig: 31, 112
+  offset: 0, 0
+  index: -1

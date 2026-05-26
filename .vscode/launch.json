@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:cookie-run-desktop}",
+            "name": "Debug CookieDesktop",
+            "target": "CookieDesktop",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug CookieDesktop"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:cookie-run-desktop}",
+            "name": "Release CookieDesktop",
+            "target": "CookieDesktop",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release CookieDesktop"
+        }
+    ]
+}

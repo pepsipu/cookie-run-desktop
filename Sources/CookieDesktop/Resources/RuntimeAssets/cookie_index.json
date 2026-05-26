@@ -1,0 +1,894 @@
+[
+  {
+    "key": "cookie0001",
+    "rarity": "Common"
+  },
+  {
+    "key": "cookie0002",
+    "rarity": "Common"
+  },
+  {
+    "key": "cookie0007",
+    "rarity": "Common"
+  },
+  {
+    "key": "cookie0008",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0009",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0012",
+    "rarity": "Common"
+  },
+  {
+    "key": "cookie0015",
+    "rarity": "Common"
+  },
+  {
+    "key": "cookie0022",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0023",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0024",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0025",
+    "rarity": "Common"
+  },
+  {
+    "key": "cookie0027",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0028",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0029",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0030",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0032",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0034",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0035",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0038",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0040",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0041",
+    "rarity": "Legendary"
+  },
+  {
+    "key": "cookie0042",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0044",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0045",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0046",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0048",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0049",
+    "rarity": "Legendary"
+  },
+  {
+    "key": "cookie0050",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0051",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0052",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0053",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0054",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0055",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0058",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0059",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0063",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0065",
+    "rarity": "Legendary"
+  },
+  {
+    "key": "cookie0069",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0070",
+    "rarity": "Legendary"
+  },
+  {
+    "key": "cookie0071",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0075",
+    "rarity": "Special"
+  },
+  {
+    "key": "cookie0103",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0106",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0109",
+    "rarity": "Witch"
+  },
+  {
+    "key": "cookie0110",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0111",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0113",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0121",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0122",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0124",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0125",
+    "rarity": "Legendary"
+  },
+  {
+    "key": "cookie0126",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0131",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0132",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0133",
+    "rarity": "Common"
+  },
+  {
+    "key": "cookie0134",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0135",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0138",
+    "rarity": "Dragon"
+  },
+  {
+    "key": "cookie0143",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0148",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0154",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0157",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0160",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0166",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0167",
+    "rarity": "Legendary"
+  },
+  {
+    "key": "cookie0169",
+    "rarity": "Super Epic"
+  },
+  {
+    "key": "cookie0170",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0228",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0231",
+    "rarity": "Legendary"
+  },
+  {
+    "key": "cookie0502",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0503",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0506",
+    "rarity": "Ancient"
+  },
+  {
+    "key": "cookie0506ak01",
+    "rarity": "Ancient Awakening"
+  },
+  {
+    "key": "cookie0507",
+    "rarity": "Ancient"
+  },
+  {
+    "key": "cookie0507ak01",
+    "rarity": "Ancient Awakening"
+  },
+  {
+    "key": "cookie0508",
+    "rarity": "Ancient"
+  },
+  {
+    "key": "cookie0508ak01",
+    "rarity": "Ancient Awakening"
+  },
+  {
+    "key": "cookie0509",
+    "rarity": "Ancient"
+  },
+  {
+    "key": "cookie0509ak01",
+    "rarity": "Ancient Awakening"
+  },
+  {
+    "key": "cookie0510",
+    "rarity": "Ancient"
+  },
+  {
+    "key": "cookie0510ak01",
+    "rarity": "Ancient Awakening"
+  },
+  {
+    "key": "cookie0511",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0512",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0513",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0514",
+    "rarity": "Rare"
+  },
+  {
+    "key": "cookie0515",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0516",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0517",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0518",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0519",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0520",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0521",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0522",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0523",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0524",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0525",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0526",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0527",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0528",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0529",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0530",
+    "rarity": "Legendary"
+  },
+  {
+    "key": "cookie0531",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0532",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0533",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0534",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0535",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0536",
+    "rarity": "Super Epic"
+  },
+  {
+    "key": "cookie0537",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0538",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0539",
+    "rarity": "Super Epic"
+  },
+  {
+    "key": "cookie0540",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0541",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0542",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0543",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0544",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0545",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0546",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0547",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0548",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0549",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0550",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0551",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0552",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0553",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0554",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0555",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0556",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0557",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0558",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0559",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0560",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0561",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0562",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0563",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0564",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0565",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0566",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0567",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0568",
+    "rarity": "Legendary"
+  },
+  {
+    "key": "cookie0569",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0570",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0571",
+    "rarity": "Super Epic"
+  },
+  {
+    "key": "cookie0572",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0573",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0574",
+    "rarity": "Super Epic"
+  },
+  {
+    "key": "cookie0575",
+    "rarity": "Super Epic"
+  },
+  {
+    "key": "cookie0576",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0577",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0578",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0579",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0580",
+    "rarity": "Special"
+  },
+  {
+    "key": "cookie0581",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0582",
+    "rarity": "Super Epic"
+  },
+  {
+    "key": "cookie0583",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie0584",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie0585",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie0586",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0587",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0588",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0589",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0590",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0591",
+    "rarity": "Special"
+  },
+  {
+    "key": "cookie0592",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0593",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0594",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0595",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0596",
+    "rarity": "Super Epic"
+  },
+  {
+    "key": "cookie0597",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0598",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0599",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0600",
+    "rarity": "Legendary"
+  },
+  {
+    "key": "cookie0601",
+    "rarity": "Beast"
+  },
+  {
+    "key": "cookie0602",
+    "rarity": "Beast"
+  },
+  {
+    "key": "cookie0603",
+    "rarity": "Beast"
+  },
+  {
+    "key": "cookie0604",
+    "rarity": "Beast"
+  },
+  {
+    "key": "cookie0605",
+    "rarity": "Beast"
+  },
+  {
+    "key": "cookie0611",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0612",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0613",
+    "rarity": "Special"
+  },
+  {
+    "key": "cookie0614",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0615",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0616",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0617",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie0618",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0619",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0620",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0621",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0622",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0623",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0624",
+    "rarity": "Super Epic"
+  },
+  {
+    "key": "cookie0625",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0628",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0629",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0630",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0631",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0632",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0633",
+    "rarity": "Super Epic"
+  },
+  {
+    "key": "cookie0634",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0635",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0636",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0637",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0638",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0639",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0640",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0641",
+    "rarity": "Super Epic"
+  },
+  {
+    "key": "cookie0642",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie0643",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0644",
+    "rarity": "Collaboration"
+  },
+  {
+    "key": "cookie0645",
+    "rarity": "Special"
+  },
+  {
+    "key": "cookie0646",
+    "rarity": "Special"
+  },
+  {
+    "key": "cookie0647",
+    "rarity": "Special"
+  },
+  {
+    "key": "cookie0648",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie0649",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie0650",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie0651",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie0652",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie0653",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie0654",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie1002",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie1004",
+    "rarity": "Epic"
+  },
+  {
+    "key": "cookie2006",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie2009",
+    "rarity": "Guest"
+  },
+  {
+    "key": "cookie3001",
+    "rarity": "Guest"
+  }
+]

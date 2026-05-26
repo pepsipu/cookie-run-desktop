@@ -1,0 +1,217 @@
+{
+  "defaultMix": 0.0,
+  "mixes": [],
+  "mixInfos": [],
+  "animations": [
+    {
+      "name": "blink",
+      "offset": 59634,
+      "length": 62,
+      "duration": 3.3333332538604736
+    },
+    {
+      "name": "call_user",
+      "offset": 59696,
+      "length": 13295,
+      "duration": null
+    },
+    {
+      "name": "die",
+      "offset": 72991,
+      "length": 1234,
+      "duration": 0.5
+    },
+    {
+      "name": "drop",
+      "offset": 74225,
+      "length": 18777,
+      "duration": null
+    },
+    {
+      "name": "eat",
+      "offset": 93002,
+      "length": 21957,
+      "duration": null
+    },
+    {
+      "name": "greeting",
+      "offset": 114959,
+      "length": 9917,
+      "duration": null
+    },
+    {
+      "name": "greeting_back",
+      "offset": 124876,
+      "length": 7182,
+      "duration": null
+    },
+    {
+      "name": "hang",
+      "offset": 132058,
+      "length": 12315,
+      "duration": null
+    },
+    {
+      "name": "idle",
+      "offset": 144373,
+      "length": 5404,
+      "duration": 2.0
+    },
+    {
+      "name": "idle_back",
+      "offset": 149777,
+      "length": 4445,
+      "duration": 2.0
+    },
+    {
+      "name": "joy",
+      "offset": 154222,
+      "length": 20246,
+      "duration": 2.3333332538604736
+    },
+    {
+      "name": "jump2_back",
+      "offset": 174468,
+      "length": 1241,
+      "duration": 0.5
+    },
+    {
+      "name": "personal1",
+      "offset": 175709,
+      "length": 20294,
+      "duration": null
+    },
+    {
+      "name": "run",
+      "offset": 196003,
+      "length": 7453,
+      "duration": 0.4000000059604645
+    },
+    {
+      "name": "run_back",
+      "offset": 203456,
+      "length": 6136,
+      "duration": 0.4000000059604645
+    },
+    {
+      "name": "see_user",
+      "offset": 209592,
+      "length": 5678,
+      "duration": 2.0
+    },
+    {
+      "name": "see_user_in",
+      "offset": 215270,
+      "length": 3656,
+      "duration": 0.5
+    },
+    {
+      "name": "shadow_mix",
+      "offset": 218926,
+      "length": 33,
+      "duration": 1.1666666269302368
+    },
+    {
+      "name": "sit",
+      "offset": 218959,
+      "length": 5205,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_back",
+      "offset": 224164,
+      "length": 4119,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_back_over",
+      "offset": 228283,
+      "length": 4205,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_floor",
+      "offset": 232488,
+      "length": 5148,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_floor_back",
+      "offset": 237636,
+      "length": 4249,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_talk",
+      "offset": 241885,
+      "length": 6862,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_talk_back",
+      "offset": 248747,
+      "length": 5298,
+      "duration": 2.0
+    },
+    {
+      "name": "smile",
+      "offset": 254045,
+      "length": 11844,
+      "duration": null
+    },
+    {
+      "name": "sprinkle",
+      "offset": 265889,
+      "length": 6510,
+      "duration": null
+    },
+    {
+      "name": "standard",
+      "offset": 272399,
+      "length": 5485,
+      "duration": 2.0
+    },
+    {
+      "name": "surprise",
+      "offset": 277884,
+      "length": 9300,
+      "duration": null
+    },
+    {
+      "name": "talk",
+      "offset": 287184,
+      "length": 7157,
+      "duration": 2.0
+    },
+    {
+      "name": "talk_back",
+      "offset": 294341,
+      "length": 5081,
+      "duration": 2.0
+    },
+    {
+      "name": "touch",
+      "offset": 299422,
+      "length": 13480,
+      "duration": 2.5
+    },
+    {
+      "name": "walk",
+      "offset": 312902,
+      "length": 7872,
+      "duration": 1.0
+    },
+    {
+      "name": "walk_back",
+      "offset": 320774,
+      "length": 6189,
+      "duration": 1.0
+    },
+    {
+      "name": "wash",
+      "offset": 326963,
+      "length": 7112,
+      "duration": null
+    }
+  ]
+}

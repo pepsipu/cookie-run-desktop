@@ -1,0 +1,902 @@
+
+cookie0560.png
+size: 1384,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TownCookieShadow
+  rotate: false
+  xy: 788, 195
+  size: 117, 75
+  orig: 117, 75
+  offset: 0, 0
+  index: -1
+ck0560/ck0560_f_arm1L
+  rotate: false
+  xy: 1067, 80
+  size: 44, 41
+  orig: 74, 73
+  offset: 17, 14
+  index: -1
+ck0560/ck0560_f_arm1R
+  rotate: false
+  xy: 748, 20
+  size: 42, 40
+  orig: 74, 73
+  offset: 15, 15
+  index: -1
+ck0560/ck0560_f_arm2L
+  rotate: false
+  xy: 457, 2
+  size: 44, 44
+  orig: 72, 72
+  offset: 13, 15
+  index: -1
+ck0560/ck0560_f_arm2R
+  rotate: false
+  xy: 792, 9
+  size: 45, 43
+  orig: 72, 72
+  offset: 14, 15
+  index: -1
+ck0560/ck0560_f_bad_eye
+  rotate: false
+  xy: 1230, 158
+  size: 88, 29
+  orig: 116, 65
+  offset: 13, 18
+  index: -1
+ck0560/ck0560_f_bad_eyebrow
+  rotate: false
+  xy: 1178, 5
+  size: 30, 12
+  orig: 61, 50
+  offset: 13, 20
+  index: -1
+ck0560/ck0560_f_bad_mouth
+  rotate: false
+  xy: 1238, 22
+  size: 19, 21
+  orig: 54, 46
+  offset: 19, 14
+  index: -1
+ck0560/ck0560_f_body
+  rotate: false
+  xy: 712, 106
+  size: 42, 59
+  orig: 77, 94
+  offset: 18, 18
+  index: -1
+ck0560/ck0560_f_body2
+  rotate: false
+  xy: 906, 133
+  size: 59, 49
+  orig: 85, 81
+  offset: 12, 15
+  index: -1
+ck0560/ck0560_f_default_eye
+  rotate: false
+  xy: 318, 128
+  size: 86, 29
+  orig: 116, 65
+  offset: 15, 18
+  index: -1
+ck0560/ck0560_f_fight_eye
+  rotate: false
+  xy: 318, 128
+  size: 86, 29
+  orig: 116, 65
+  offset: 15, 18
+  index: -1
+ck0560/ck0560_f_default_eyebrow
+  rotate: false
+  xy: 581, 3
+  size: 29, 17
+  orig: 61, 50
+  offset: 14, 15
+  index: -1
+ck0560/ck0560_f_default_mouth
+  rotate: false
+  xy: 1285, 33
+  size: 18, 11
+  orig: 54, 46
+  offset: 18, 18
+  index: -1
+ck0560/ck0560_f_fight_mouth
+  rotate: false
+  xy: 1285, 33
+  size: 18, 11
+  orig: 54, 46
+  offset: 18, 18
+  index: -1
+ck0560/ck0560_f_eat_eye
+  rotate: false
+  xy: 503, 2
+  size: 76, 12
+  orig: 108, 49
+  offset: 14, 19
+  index: -1
+ck0560/ck0560_f_eat_eyebrow
+  rotate: false
+  xy: 1353, 88
+  size: 29, 17
+  orig: 61, 50
+  offset: 14, 15
+  index: -1
+ck0560/ck0560_f_eat_mouth
+  rotate: false
+  xy: 1223, 45
+  size: 25, 23
+  orig: 59, 54
+  offset: 17, 16
+  index: -1
+ck0560/ck0560_f_feetL
+  rotate: false
+  xy: 1223, 70
+  size: 24, 44
+  orig: 59, 80
+  offset: 17, 19
+  index: -1
+ck0560/ck0560_f_feetR
+  rotate: false
+  xy: 1281, 62
+  size: 23, 45
+  orig: 59, 80
+  offset: 18, 18
+  index: -1
+ck0560/ck0560_f_fight_eyebrow
+  rotate: false
+  xy: 1353, 52
+  size: 28, 23
+  orig: 61, 50
+  offset: 17, 14
+  index: -1
+ck0560/ck0560_f_glass
+  rotate: false
+  xy: 1123, 157
+  size: 105, 40
+  orig: 139, 76
+  offset: 18, 18
+  index: -1
+ck0560/ck0560_f_hair1R
+  rotate: false
+  xy: 307, 46
+  size: 67, 80
+  orig: 92, 112
+  offset: 14, 16
+  index: -1
+ck0560/ck0560_f_hair2L
+  rotate: false
+  xy: 376, 48
+  size: 57, 78
+  orig: 90, 111
+  offset: 17, 16
+  index: -1
+ck0560/ck0560_f_hair3R
+  rotate: false
+  xy: 1231, 189
+  size: 84, 81
+  orig: 112, 116
+  offset: 13, 18
+  index: -1
+ck0560/ck0560_f_hair4R
+  rotate: false
+  xy: 967, 85
+  size: 49, 36
+  orig: 83, 68
+  offset: 17, 17
+  index: -1
+ck0560/ck0560_f_hand1L
+  rotate: false
+  xy: 713, 3
+  size: 28, 29
+  orig: 58, 58
+  offset: 16, 13
+  index: -1
+ck0560/ck0560_f_hand1R
+  rotate: false
+  xy: 1108, 47
+  size: 28, 26
+  orig: 58, 58
+  offset: 14, 15
+  index: -1
+ck0560/ck0560_f_hand2
+  rotate: false
+  xy: 1138, 47
+  size: 28, 26
+  orig: 56, 58
+  offset: 15, 17
+  index: -1
+ck0560/ck0560_f_hang_eye
+  rotate: false
+  xy: 2, 4
+  size: 67, 33
+  orig: 116, 65
+  offset: 24, 15
+  index: -1
+ck0560/ck0560_f_hang_eyebrow
+  rotate: false
+  xy: 698, 82
+  size: 56, 22
+  orig: 61, 50
+  offset: 3, 14
+  index: -1
+ck0560/ck0560_f_hang_mouth
+  rotate: false
+  xy: 406, 129
+  size: 27, 28
+  orig: 54, 46
+  offset: 13, 10
+  index: -1
+ck0560/ck0560_f_happy_eye
+  rotate: false
+  xy: 1016, 140
+  size: 67, 28
+  orig: 116, 61
+  offset: 25, 14
+  index: -1
+ck0560/ck0560_f_happy_eyebrow
+  rotate: false
+  xy: 1306, 34
+  size: 24, 22
+  orig: 65, 53
+  offset: 18, 16
+  index: -1
+ck0560/ck0560_f_happy_mouth
+  rotate: false
+  xy: 1208, 22
+  size: 28, 21
+  orig: 65, 58
+  offset: 18, 19
+  index: -1
+ck0560/ck0560_f_head
+  rotate: false
+  xy: 431, 161
+  size: 107, 109
+  orig: 138, 132
+  offset: 13, 10
+  index: -1
+ck0560/ck0560_f_leg1L
+  rotate: false
+  xy: 1056, 4
+  size: 23, 39
+  orig: 59, 74
+  offset: 18, 18
+  index: -1
+ck0560/ck0560_f_leg1R
+  rotate: false
+  xy: 953, 2
+  size: 24, 38
+  orig: 59, 74
+  offset: 18, 19
+  index: -1
+ck0560/ck0560_f_lie_eye
+  rotate: false
+  xy: 660, 167
+  size: 84, 23
+  orig: 116, 65
+  offset: 14, 12
+  index: -1
+ck0560/ck0560_f_lie_eyebrow
+  rotate: false
+  xy: 743, 3
+  size: 38, 15
+  orig: 61, 50
+  offset: 17, 18
+  index: -1
+ck0560/ck0560_f_lie_mouth
+  rotate: false
+  xy: 1266, 8
+  size: 22, 12
+  orig: 54, 46
+  offset: 14, 16
+  index: -1
+ck0560/ck0560_f_mic
+  rotate: false
+  xy: 792, 129
+  size: 59, 64
+  orig: 78, 83
+  offset: 8, 13
+  index: -1
+ck0560/ck0560_f_mic_line1
+  rotate: false
+  xy: 435, 48
+  size: 35, 32
+  orig: 67, 64
+  offset: 15, 15
+  index: -1
+ck0560/ck0560_f_mic_line2
+  rotate: false
+  xy: 678, 2
+  size: 33, 30
+  orig: 68, 62
+  offset: 17, 18
+  index: -1
+ck0560/ck0560_f_necklace
+  rotate: false
+  xy: 1196, 45
+  size: 25, 28
+  orig: 58, 63
+  offset: 17, 18
+  index: -1
+ck0560/ck0560_f_sleeveL
+  rotate: false
+  xy: 880, 79
+  size: 41, 48
+  orig: 69, 74
+  offset: 16, 11
+  index: -1
+ck0560/ck0560_f_sleeveR
+  rotate: false
+  xy: 923, 85
+  size: 42, 46
+  orig: 69, 74
+  offset: 14, 14
+  index: -1
+ck0560/ck0560_f_touch_eye
+  rotate: false
+  xy: 1016, 123
+  size: 75, 15
+  orig: 116, 65
+  offset: 21, 20
+  index: -1
+ck0560/ck0560_f_touch_eyebrow
+  rotate: false
+  xy: 1259, 31
+  size: 24, 13
+  orig: 61, 50
+  offset: 22, 23
+  index: -1
+ck0560/ck0560_f_touch_mouth
+  rotate: false
+  xy: 1290, 8
+  size: 22, 23
+  orig: 54, 46
+  offset: 16, 7
+  index: -1
+ck0560/ck0560_heart
+  rotate: false
+  xy: 1178, 19
+  size: 28, 24
+  orig: 56, 54
+  offset: 15, 16
+  index: -1
+ck0560/ck0560_phone
+  rotate: false
+  xy: 839, 2
+  size: 41, 51
+  orig: 75, 85
+  offset: 17, 17
+  index: -1
+ck0560/ck0560_q_arm1L
+  rotate: false
+  xy: 1016, 45
+  size: 45, 36
+  orig: 78, 69
+  offset: 17, 15
+  index: -1
+ck0560/ck0560_q_arm1R
+  rotate: false
+  xy: 1181, 75
+  size: 40, 39
+  orig: 74, 73
+  offset: 15, 15
+  index: -1
+ck0560/ck0560_q_arm2L
+  rotate: false
+  xy: 926, 46
+  size: 45, 37
+  orig: 74, 68
+  offset: 14, 17
+  index: -1
+ck0560/ck0560_q_arm2R
+  rotate: false
+  xy: 302, 2
+  size: 41, 42
+  orig: 72, 72
+  offset: 16, 16
+  index: -1
+ck0560/ck0560_q_bad_eye
+  rotate: false
+  xy: 376, 2
+  size: 79, 44
+  orig: 108, 78
+  offset: 14, 17
+  index: -1
+ck0560/ck0560_q_bad_eyebrow
+  rotate: false
+  xy: 1210, 6
+  size: 28, 14
+  orig: 63, 45
+  offset: 17, 15
+  index: -1
+ck0560/ck0560_q_bad_mouth
+  rotate: false
+  xy: 1113, 102
+  size: 17, 19
+  orig: 55, 47
+  offset: 19, 14
+  index: -1
+ck0560/ck0560_q_body
+  rotate: false
+  xy: 839, 55
+  size: 39, 72
+  orig: 77, 104
+  offset: 19, 18
+  index: -1
+ck0560/ck0560_q_body2
+  rotate: false
+  xy: 503, 16
+  size: 51, 67
+  orig: 84, 93
+  offset: 16, 13
+  index: -1
+ck0560/ck0560_q_default_eye
+  rotate: false
+  xy: 632, 120
+  size: 78, 45
+  orig: 108, 78
+  offset: 14, 17
+  index: -1
+ck0560/ck0560_q_eat_eye
+  rotate: false
+  xy: 632, 120
+  size: 78, 45
+  orig: 108, 78
+  offset: 14, 17
+  index: -1
+ck0560/ck0560_q_default_eyebrow
+  rotate: false
+  xy: 1291, 114
+  size: 27, 9
+  orig: 63, 45
+  offset: 18, 18
+  index: -1
+ck0560/ck0560_q_fight_eyebrow
+  rotate: false
+  xy: 1291, 114
+  size: 27, 9
+  orig: 63, 45
+  offset: 18, 18
+  index: -1
+ck0560/ck0560_q_default_mouth
+  rotate: false
+  xy: 1332, 55
+  size: 19, 11
+  orig: 55, 47
+  offset: 18, 18
+  index: -1
+ck0560/ck0560_q_eat_eyebrow
+  rotate: false
+  xy: 1353, 77
+  size: 29, 9
+  orig: 63, 45
+  offset: 16, 18
+  index: -1
+ck0560/ck0560_q_eat_mouth
+  rotate: false
+  xy: 1352, 30
+  size: 23, 20
+  orig: 55, 47
+  offset: 18, 17
+  index: -1
+ck0560/ck0560_q_feetL
+  rotate: false
+  xy: 1081, 3
+  size: 23, 42
+  orig: 59, 80
+  offset: 18, 19
+  index: -1
+ck0560/ck0560_q_feetR
+  rotate: false
+  xy: 1106, 3
+  size: 22, 42
+  orig: 59, 79
+  offset: 19, 18
+  index: -1
+ck0560/ck0560_q_fight_eye
+  rotate: false
+  xy: 221, 7
+  size: 79, 45
+  orig: 108, 78
+  offset: 14, 17
+  index: -1
+ck0560/ck0560_q_fight_mouth
+  rotate: false
+  xy: 1240, 6
+  size: 24, 14
+  orig: 55, 47
+  offset: 17, 18
+  index: -1
+ck0560/ck0560_q_glass
+  rotate: false
+  xy: 907, 184
+  size: 112, 86
+  orig: 137, 104
+  offset: 9, 11
+  index: -1
+ck0560/ck0560_q_hair1L
+  rotate: false
+  xy: 497, 85
+  size: 61, 74
+  orig: 93, 110
+  offset: 15, 19
+  index: -1
+ck0560/ck0560_q_hair2R
+  rotate: false
+  xy: 435, 82
+  size: 60, 77
+  orig: 91, 111
+  offset: 15, 15
+  index: -1
+ck0560/ck0560_q_hair3
+  rotate: false
+  xy: 221, 54
+  size: 84, 80
+  orig: 114, 110
+  offset: 14, 17
+  index: -1
+ck0560/ck0560_q_hair4
+  rotate: false
+  xy: 1063, 47
+  size: 43, 31
+  orig: 78, 66
+  offset: 16, 19
+  index: -1
+ck0560/ck0560_q_hand1L
+  rotate: false
+  xy: 1250, 47
+  size: 26, 27
+  orig: 57, 58
+  offset: 16, 15
+  index: -1
+ck0560/ck0560_q_hand1R
+  rotate: false
+  xy: 1113, 75
+  size: 25, 25
+  orig: 58, 58
+  offset: 16, 16
+  index: -1
+ck0560/ck0560_q_hand2
+  rotate: false
+  xy: 1249, 76
+  size: 30, 31
+  orig: 56, 58
+  offset: 13, 15
+  index: -1
+ck0560/ck0560_q_hang_eye
+  rotate: false
+  xy: 633, 70
+  size: 63, 48
+  orig: 108, 78
+  offset: 23, 14
+  index: -1
+ck0560/ck0560_q_hang_eyebrow
+  rotate: false
+  xy: 618, 2
+  size: 58, 30
+  orig: 63, 45
+  offset: 4, 9
+  index: -1
+ck0560/ck0560_q_hang_mouth
+  rotate: false
+  xy: 472, 48
+  size: 27, 32
+  orig: 55, 47
+  offset: 12, 5
+  index: -1
+ck0560/ck0560_q_happy_eye
+  rotate: false
+  xy: 556, 22
+  size: 60, 49
+  orig: 108, 78
+  offset: 24, 15
+  index: -1
+ck0560/ck0560_q_happy_eyebrow
+  rotate: false
+  xy: 1093, 123
+  size: 37, 16
+  orig: 63, 45
+  offset: 10, 12
+  index: -1
+ck0560/ck0560_q_happy_mouth
+  rotate: false
+  xy: 1168, 47
+  size: 26, 26
+  orig: 55, 47
+  offset: 16, 10
+  index: -1
+ck0560/ck0560_q_head
+  rotate: false
+  xy: 318, 159
+  size: 111, 111
+  orig: 134, 135
+  offset: 14, 19
+  index: -1
+ck0560/ck0560_q_inear
+  rotate: false
+  xy: 345, 6
+  size: 29, 38
+  orig: 61, 67
+  offset: 17, 13
+  index: -1
+ck0560/ck0560_q_leg1L
+  rotate: false
+  xy: 1156, 8
+  size: 20, 37
+  orig: 58, 76
+  offset: 19, 20
+  index: -1
+ck0560/ck0560_q_leg1R
+  rotate: false
+  xy: 1331, 68
+  size: 20, 37
+  orig: 58, 76
+  offset: 19, 20
+  index: -1
+ck0560/ck0560_q_lie_eye
+  rotate: false
+  xy: 560, 73
+  size: 71, 35
+  orig: 108, 78
+  offset: 18, 20
+  index: -1
+ck0560/ck0560_q_lie_eyebrow
+  rotate: false
+  xy: 1259, 22
+  size: 25, 7
+  orig: 63, 45
+  offset: 19, 19
+  index: -1
+ck0560/ck0560_q_lie_mouth
+  rotate: false
+  xy: 1314, 18
+  size: 18, 10
+  orig: 55, 47
+  offset: 19, 19
+  index: -1
+ck0560/ck0560_q_mic
+  rotate: false
+  xy: 967, 123
+  size: 47, 59
+  orig: 74, 87
+  offset: 19, 17
+  index: -1
+ck0560/ck0560_q_mic_line1
+  rotate: false
+  xy: 1085, 141
+  size: 35, 27
+  orig: 69, 61
+  offset: 17, 16
+  index: -1
+ck0560/ck0560_q_mic_line2
+  rotate: false
+  xy: 560, 110
+  size: 70, 60
+  orig: 70, 60
+  offset: 0, 0
+  index: -1
+ck0560/ck0560_q_necklace
+  rotate: false
+  xy: 1291, 125
+  size: 27, 31
+  orig: 62, 67
+  offset: 17, 18
+  index: -1
+ck0560/ck0560_q_sleeveL
+  rotate: false
+  xy: 1229, 116
+  size: 34, 39
+  orig: 70, 73
+  offset: 19, 16
+  index: -1
+ck0560/ck0560_q_sleeveR
+  rotate: false
+  xy: 1016, 2
+  size: 38, 41
+  orig: 71, 75
+  offset: 17, 17
+  index: -1
+ck0560/ck0560_q_touch_eye
+  rotate: false
+  xy: 618, 34
+  size: 74, 34
+  orig: 108, 78
+  offset: 16, 16
+  index: -1
+ck0560/ck0560_q_touch_eyebrow
+  rotate: false
+  xy: 1278, 46
+  size: 26, 14
+  orig: 63, 45
+  offset: 22, 17
+  index: -1
+ck0560/ck0560_q_touch_mouth
+  rotate: false
+  xy: 1332, 30
+  size: 18, 23
+  orig: 55, 47
+  offset: 18, 11
+  index: -1
+ck0560/ck0560_qb_arm1L
+  rotate: false
+  xy: 1018, 83
+  size: 47, 38
+  orig: 78, 69
+  offset: 14, 14
+  index: -1
+ck0560/ck0560_qb_arm1R
+  rotate: false
+  xy: 973, 42
+  size: 41, 41
+  orig: 73, 73
+  offset: 18, 14
+  index: -1
+ck0560/ck0560_qb_arm2L
+  rotate: false
+  xy: 1181, 116
+  size: 46, 39
+  orig: 74, 68
+  offset: 15, 15
+  index: -1
+ck0560/ck0560_qb_arm2R
+  rotate: false
+  xy: 882, 34
+  size: 42, 43
+  orig: 71, 72
+  offset: 15, 15
+  index: -1
+ck0560/ck0560_qb_body
+  rotate: false
+  xy: 792, 54
+  size: 45, 73
+  orig: 77, 104
+  offset: 16, 16
+  index: -1
+ck0560/ck0560_qb_body2
+  rotate: false
+  xy: 853, 129
+  size: 51, 64
+  orig: 84, 93
+  offset: 15, 16
+  index: -1
+ck0560/ck0560_qb_feetL
+  rotate: false
+  xy: 1265, 109
+  size: 24, 47
+  orig: 58, 81
+  offset: 18, 19
+  index: -1
+ck0560/ck0560_qb_feetR
+  rotate: false
+  xy: 1306, 58
+  size: 23, 47
+  orig: 58, 80
+  offset: 17, 19
+  index: -1
+ck0560/ck0560_qb_glass
+  rotate: false
+  xy: 1123, 199
+  size: 106, 71
+  orig: 137, 104
+  offset: 15, 14
+  index: -1
+ck0560/ck0560_qb_hair
+  rotate: false
+  xy: 71, 2
+  size: 148, 117
+  orig: 172, 144
+  offset: 12, 15
+  index: -1
+ck0560/ck0560_qb_hand1L
+  rotate: false
+  xy: 1140, 79
+  size: 28, 27
+  orig: 57, 58
+  offset: 15, 14
+  index: -1
+ck0560/ck0560_qb_hand1R
+  rotate: false
+  xy: 882, 5
+  size: 29, 27
+  orig: 58, 57
+  offset: 16, 14
+  index: -1
+ck0560/ck0560_qb_head
+  rotate: false
+  xy: 540, 172
+  size: 118, 98
+  orig: 140, 135
+  offset: 11, 19
+  index: -1
+ck0560/ck0560_qb_leg1L
+  rotate: false
+  xy: 926, 2
+  size: 25, 42
+  orig: 58, 76
+  offset: 16, 18
+  index: -1
+ck0560/ck0560_qb_leg1R
+  rotate: false
+  xy: 1130, 6
+  size: 24, 39
+  orig: 58, 76
+  offset: 17, 19
+  index: -1
+ck0560/ck0560_qb_mic
+  rotate: false
+  xy: 1317, 211
+  size: 65, 59
+  orig: 82, 81
+  offset: 11, 12
+  index: -1
+ck0560/ck0560_qb_mic_line1
+  rotate: false
+  xy: 979, 5
+  size: 32, 35
+  orig: 64, 66
+  offset: 14, 16
+  index: -1
+ck0560/ck0560_qb_sleeveL
+  rotate: false
+  xy: 698, 34
+  size: 48, 46
+  orig: 70, 73
+  offset: 12, 13
+  index: -1
+ck0560/ck0560_qb_sleeveR
+  rotate: false
+  xy: 1132, 108
+  size: 47, 47
+  orig: 71, 75
+  offset: 12, 14
+  index: -1
+ck0560/ck0560_tool_axe
+  rotate: false
+  xy: 1320, 107
+  size: 62, 102
+  orig: 142, 142
+  offset: 43, 0
+  index: -1
+ck0560/ck0560_tool_broom
+  rotate: false
+  xy: 2, 39
+  size: 67, 231
+  orig: 96, 285
+  offset: 12, 34
+  index: -1
+ck0560/ck0560_tool_hammer
+  rotate: false
+  xy: 212, 136
+  size: 104, 134
+  orig: 170, 227
+  offset: 32, 6
+  index: -1
+ck0560/ck0560_tool_pickax
+  rotate: false
+  xy: 71, 121
+  size: 139, 149
+  orig: 211, 215
+  offset: 40, 10
+  index: -1
+ck0560/ck0560_tool_straw
+  rotate: false
+  xy: 756, 62
+  size: 34, 128
+  orig: 98, 169
+  offset: 32, 19
+  index: -1
+ck0560/ck0560_tool_wateringcan
+  rotate: false
+  xy: 660, 192
+  size: 126, 78
+  orig: 177, 127
+  offset: 16, 20
+  index: -1
+light01
+  rotate: false
+  xy: 1021, 170
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1

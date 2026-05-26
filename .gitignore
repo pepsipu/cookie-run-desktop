@@ -1,0 +1,5 @@
+.build/
+dist/
+reverse/
+.DS_Store
+__pycache__/

@@ -1,0 +1,169 @@
+{
+  "defaultMix": 0.0,
+  "mixes": [],
+  "mixInfos": [],
+  "animations": [
+    {
+      "name": "blink",
+      "offset": 90516,
+      "length": 187,
+      "duration": 3.0999999046325684
+    },
+    {
+      "name": "call_user",
+      "offset": 90703,
+      "length": 9470,
+      "duration": null
+    },
+    {
+      "name": "drop",
+      "offset": 100173,
+      "length": 7858,
+      "duration": null
+    },
+    {
+      "name": "greeting",
+      "offset": 108031,
+      "length": 9639,
+      "duration": null
+    },
+    {
+      "name": "greeting_back",
+      "offset": 117670,
+      "length": 6051,
+      "duration": null
+    },
+    {
+      "name": "hang",
+      "offset": 123721,
+      "length": 4041,
+      "duration": null
+    },
+    {
+      "name": "idle",
+      "offset": 127762,
+      "length": 5562,
+      "duration": 2.0
+    },
+    {
+      "name": "idle_back",
+      "offset": 133324,
+      "length": 3626,
+      "duration": 2.0
+    },
+    {
+      "name": "interaction",
+      "offset": 136950,
+      "length": 358695,
+      "duration": null
+    },
+    {
+      "name": "joy",
+      "offset": 495645,
+      "length": 11078,
+      "duration": 3.1666667461395264
+    },
+    {
+      "name": "landing",
+      "offset": 506723,
+      "length": 7963,
+      "duration": 1.5333333015441895
+    },
+    {
+      "name": "personal1",
+      "offset": 514686,
+      "length": 14642,
+      "duration": null
+    },
+    {
+      "name": "see_user",
+      "offset": 529328,
+      "length": 6128,
+      "duration": 2.0
+    },
+    {
+      "name": "see_user_in",
+      "offset": 535456,
+      "length": 3613,
+      "duration": 0.6666666865348816
+    },
+    {
+      "name": "shadow_mix",
+      "offset": 539069,
+      "length": 28,
+      "duration": 0.0
+    },
+    {
+      "name": "sit",
+      "offset": 539097,
+      "length": 4809,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_back",
+      "offset": 543906,
+      "length": 2625,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_back_over",
+      "offset": 546531,
+      "length": 2460,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_floor",
+      "offset": 548991,
+      "length": 4528,
+      "duration": 2.0
+    },
+    {
+      "name": "sit_floor_back",
+      "offset": 553519,
+      "length": 2811,
+      "duration": 2.0
+    },
+    {
+      "name": "standard",
+      "offset": 556330,
+      "length": 4023,
+      "duration": 2.0
+    },
+    {
+      "name": "talk",
+      "offset": 560353,
+      "length": 13434,
+      "duration": 4.0
+    },
+    {
+      "name": "talk_back",
+      "offset": 573787,
+      "length": 8644,
+      "duration": 4.0
+    },
+    {
+      "name": "touch",
+      "offset": 582431,
+      "length": 9537,
+      "duration": 2.6666667461395264
+    },
+    {
+      "name": "waiting",
+      "offset": 591968,
+      "length": 5597,
+      "duration": 2.0
+    },
+    {
+      "name": "walk",
+      "offset": 597565,
+      "length": 9493,
+      "duration": 1.0666667222976685
+    },
+    {
+      "name": "walk_back",
+      "offset": 607058,
+      "length": 6677,
+      "duration": 1.0666667222976685
+    }
+  ]
+}

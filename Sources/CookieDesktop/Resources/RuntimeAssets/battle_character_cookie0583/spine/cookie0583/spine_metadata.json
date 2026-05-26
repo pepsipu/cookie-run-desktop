@@ -1,0 +1,211 @@
+{
+  "defaultMix": 0.0,
+  "mixes": [],
+  "mixInfos": [],
+  "animations": [
+    {
+      "name": "blink",
+      "offset": 58993,
+      "length": 14,
+      "duration": 0.0
+    },
+    {
+      "name": "call_user",
+      "offset": 59007,
+      "length": 9323,
+      "duration": null
+    },
+    {
+      "name": "die",
+      "offset": 68330,
+      "length": 1448,
+      "duration": 0.4000000059604645
+    },
+    {
+      "name": "drop",
+      "offset": 69778,
+      "length": 5496,
+      "duration": null
+    },
+    {
+      "name": "greeting",
+      "offset": 75274,
+      "length": 5443,
+      "duration": null
+    },
+    {
+      "name": "greeting_back",
+      "offset": 80717,
+      "length": 3716,
+      "duration": null
+    },
+    {
+      "name": "hang",
+      "offset": 84433,
+      "length": 12141,
+      "duration": null
+    },
+    {
+      "name": "idle",
+      "offset": 96574,
+      "length": 6307,
+      "duration": 2.0
+    },
+    {
+      "name": "idle_back",
+      "offset": 102881,
+      "length": 3408,
+      "duration": 2.0
+    },
+    {
+      "name": "joy",
+      "offset": 106289,
+      "length": 10288,
+      "duration": 3.0
+    },
+    {
+      "name": "jump2_back",
+      "offset": 116577,
+      "length": 1455,
+      "duration": 0.4000000059604645
+    },
+    {
+      "name": "personal1",
+      "offset": 118032,
+      "length": 17416,
+      "duration": null
+    },
+    {
+      "name": "run",
+      "offset": 135448,
+      "length": 3888,
+      "duration": 0.6666666865348816
+    },
+    {
+      "name": "run_back",
+      "offset": 139336,
+      "length": 3377,
+      "duration": 0.6666666865348816
+    },
+    {
+      "name": "see_user",
+      "offset": 142713,
+      "length": 3633,
+      "duration": 2.0
+    },
+    {
+      "name": "see_user_in",
+      "offset": 146346,
+      "length": 2535,
+      "duration": 0.3333333432674408
+    },
+    {
+      "name": "shadow_mix",
+      "offset": 148881,
+      "length": 28,
+      "duration": 0.0
+    },
+    {
+      "name": "sit",
+      "offset": 148909,
+      "length": 4461,
+      "duration": 1.6666666269302368
+    },
+    {
+      "name": "sit_back",
+      "offset": 153370,
+      "length": 4320,
+      "duration": 1.6666666269302368
+    },
+    {
+      "name": "sit_back_over",
+      "offset": 157690,
+      "length": 4352,
+      "duration": 1.6666666269302368
+    },
+    {
+      "name": "sit_floor",
+      "offset": 162042,
+      "length": 4517,
+      "duration": 1.6666666269302368
+    },
+    {
+      "name": "sit_floor_back",
+      "offset": 166559,
+      "length": 3211,
+      "duration": 1.6666666269302368
+    },
+    {
+      "name": "sit_talk",
+      "offset": 169770,
+      "length": 8367,
+      "duration": 3.3333332538604736
+    },
+    {
+      "name": "sit_talk_back",
+      "offset": 178137,
+      "length": 7010,
+      "duration": 3.3333332538604736
+    },
+    {
+      "name": "smile",
+      "offset": 185147,
+      "length": 10256,
+      "duration": null
+    },
+    {
+      "name": "sprinkle",
+      "offset": 195403,
+      "length": 6244,
+      "duration": null
+    },
+    {
+      "name": "standard",
+      "offset": 201647,
+      "length": 6261,
+      "duration": 2.3333332538604736
+    },
+    {
+      "name": "surprise",
+      "offset": 207908,
+      "length": 10713,
+      "duration": null
+    },
+    {
+      "name": "talk",
+      "offset": 218621,
+      "length": 12512,
+      "duration": 4.0
+    },
+    {
+      "name": "talk_back",
+      "offset": 231133,
+      "length": 6053,
+      "duration": 4.0
+    },
+    {
+      "name": "touch",
+      "offset": 237186,
+      "length": 12703,
+      "duration": 2.5
+    },
+    {
+      "name": "walk",
+      "offset": 249889,
+      "length": 3871,
+      "duration": 1.3333333730697632
+    },
+    {
+      "name": "walk_back",
+      "offset": 253760,
+      "length": 3378,
+      "duration": 1.3333333730697632
+    },
+    {
+      "name": "wash",
+      "offset": 257138,
+      "length": 5502,
+      "duration": null
+    }
+  ]
+}
